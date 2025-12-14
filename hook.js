@@ -1,3 +1,6 @@
+// Example created during class to practice useReducer
+
+
 import axios from 'axios';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect, useState,useReducer } from 'react';
